@@ -6,13 +6,19 @@ Welcome to the lilachop wiki!
 
 1. Go into the */Users/Huckleberry/Source/lilachop* directory.  This is the top-level source directory.
 2. Run `cvs up` 
-3. Go into the *data* directory 
-4. Create *postNNN*, where the *NNN* is a number higher than the last post, e.g., *post001* then *post002*
-5. Run `cvs add postNNN` for the new directory.
-6. Go into the *postNNN* directory.
+3. Go into the *data* directory: `cd data`.
+4. Create *postNNN*, where the *NNN* is a number higher than the last post, e.g., *post001* then *post002*: `mkdir postNNN`.
+5. Run `cvs add postNNN` for the new directory.  You can do this from anywhere, e.g., `cvs add data/postNNN` from the top-level source directory.
+6. Go into the *postNNN* directory: `cd postNNN`.
 7. Create your file called *postNNN.md*.  **Remember: this is the name of the URL.  If it's different from the directory name, it'll be confusing for you to find the file later, if you want to change it.**
-8. At some point, run `cvs add postNNN.md`.
-9. When you want to connect the file to the build, add the full path *postNNN/postNNN.md* to the *GNUmakefile* in the top-level source directory.
+8. Edit the file with `vim`, do whatever you want.
+8. At some point, run `cvs add postNNN.md` from within the *postNNN* directory.  Or run it from anywhere else, pointing to the file, e.g., `cvs add data/postNNN/postNNN.md`.
+9. When you want to connect the file to the build, add the full path *postNNN/postNNN.md* to the *GNUmakefile* in the top-level source directory.  You'll need to add to the `MDS` variable.  It will look like:
+
+        MDS = data/post001/post001.md \
+              data/post002/post002.md
+
+    Add yours to the end of the list.  Make sure each file before has the trailing slash with no white-space following it.  I know that's confusing.  If it's too much, we can simplify that step out.
 10. To see your changes, from the top-level source directory run `make installwww`.  It will put everything in */Users/Huckleberry/Source/lilachop*.  Point your browser to there.
 11. From the top-level directory, run `cvs commit` to push your changes to the server.
 
