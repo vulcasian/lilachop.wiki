@@ -12,15 +12,16 @@ Welcome to the lilachop wiki!
 6. Go into the *postNNN* directory: `cd postNNN`.
 7. Create your file called *postNNN.md*.  **Remember: this is the name of the URL.  If it's different from the directory name, it'll be confusing for you to find the file later, if you want to change it.**
 8. Edit the file with `vim`, do whatever you want.
-8. At some point, run `cvs add postNNN.md` from within the *postNNN* directory.  Or run it from anywhere else, pointing to the file, e.g., `cvs add data/postNNN/postNNN.md`.
-9. When you want to connect the file to the build, add the full path *postNNN/postNNN.md* to the *GNUmakefile* in the top-level source directory.  You'll need to add to the `MDS` variable.  It will look like:
+9. Run `aspell [-H] -c -l en_GB postNNN.md`to spell check
+10. At some point, run `cvs add postNNN.md` from within the *postNNN* directory.  Or run it from anywhere else, pointing to the file, e.g., `cvs add data/postNNN/postNNN.md`.
+11. When you want to connect the file to the build, add the full path *postNNN/postNNN.md* to the *GNUmakefile* in the top-level source directory.  You'll need to add to the `MDS` variable.  It will look like:
 
         MDS = data/post001/post001.md \
               data/post002/post002.md
 
     Add yours to the end of the list.  Make sure each file before has the trailing slash with no white-space following it.  I know that's confusing.  If it's too much, we can simplify that step out.
-10. To see your changes, from the top-level source directory run `make installwww`.  It will put everything in */Users/Huckleberry/Source/lilachop*.  Point your browser to there.
-11. From the top-level directory, run `cvs commit` to push your changes to the server.
+12. To see your changes, from the top-level source directory run `make installwww`.  It will put everything in */Users/Huckleberry/Source/lilachop*.  Point your browser to there.
+13. From the top-level directory, run `cvs commit` to push your changes to the server.
 
 You can run the CVS commands whenever you want; but if you're going to leave and come back to your work later, it's best to have them checked in.  They need to be in that order, however---first add the directory, then the file, then commit.
 
