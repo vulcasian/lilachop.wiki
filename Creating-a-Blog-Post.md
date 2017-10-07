@@ -25,3 +25,13 @@ Welcome to the lilachop wiki!
 You can run the CVS commands whenever you want; but if you're going to leave and come back to your work later, it's best to have them checked in.  They need to be in that order, however---first add the directory, then the file, then commit.
 
 You can run `make clean` whenever you want from the top-level source directory.  It will tidy everything up, but it's not necessary (ever).
+
+## Images
+
+If you add images, put them in your blog posting directory (*data/postNNN* like above).  The name you give the file will be the name you include in your Markdown.  For example, if your image is *data/postNNN/postNNN.jpg*, the link you'll need to use in your Markdown file is to *postNNN.jpg*.
+
+Once you add an image to the blog posting directory, at some point add it to CVS:
+
+    cvs add -kb postNNN.jpg
+
+The **-kb** just means that it's a **b**inary file.  You can run the add command anywhere, e.g., `cvs add -kb data/postNNN/postNNN.jpg`.  As usual, make sure that you run `cvs commit` at some point afterward to note the addition.
