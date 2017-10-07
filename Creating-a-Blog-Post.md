@@ -36,3 +36,7 @@ Once you add an image to the blog posting directory, at some point add it to CVS
     cvs add -kb postNNN.jpg
 
 The **-kb** just means that it's a **b**inary file.  You can run the add command anywhere, e.g., `cvs add -kb data/postNNN/postNNN.jpg`.  As usual, make sure that you run `cvs commit` at some point afterward to note the addition.
+
+## Some other useful commands
+
+`set tw =72`and `gq + down tab`keeps everything in a set width.
