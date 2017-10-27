@@ -40,3 +40,5 @@ The **-kb** just means that it's a **b**inary file.  You can run the add command
 ## Some other useful commands
 
 `set tw =72`and `gq + down tab`keeps everything in a set width.
+
+`cvs -q up | grep '?'`prints everything *not* in CVS
