@@ -20,7 +20,7 @@ Welcome to the lilachop wiki!
               data/post002/post002.md
 
     Add yours to the end of the list.  Make sure each file before has the trailing slash with no white-space following it.  I know that's confusing.  If it's too much, we can simplify that step out.
-12. To see your changes, from the top-level source directory run `make installwww`.  It will put everything in */Users/Huckleberry/Source/lilachop/build*.  Point your browser to there.
+12. To see your changes, from the top-level source directory run `make installwww`.  It will put everything in *file:///Users/Huckleberry/Source/lilachop/build/index.html*.  Point your browser to there.
 13. From the top-level directory, run `cvs commit` to push your changes to the server.
 
 You can run the CVS commands whenever you want; but if you're going to leave and come back to your work later, it's best to have them checked in.  They need to be in that order, however---first add the directory, then the file, then commit.
