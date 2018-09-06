@@ -48,4 +48,4 @@ The **-kb** just means that it's a **b**inary file.  You can run the add command
 * Did you add the article to the GNUmake file? Did you run CVS commit GNUmakefile from the lilachop directory?
 * Did add the thumbnails or html file to CVS? (If you accidentally added the thumbnails, run `rm article042a.jpg.thumb ; cvs remove article042a.jpg.thumb`for all the thumbnails you accidentally added.)
 * Check the date of the article if it does not appear in the index
-* Try running xmllint article0##.xml and check if there are unescaped &amp; or other characters.
+* Try running `xmllint article0##.xml` and check if there are unescaped &amp; or other characters.
