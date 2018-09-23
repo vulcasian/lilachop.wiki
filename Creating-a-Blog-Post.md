@@ -23,8 +23,8 @@ Welcome to the lilachop wiki!
 12. To see your changes, from the top-level source directory run `make installwww`.  It will put everything in *file:///Users/Huckleberry/Source/lilachop/build/index.html*.  Point your browser to there.
 13. From the top-level directory, first run `make clean` then run `cvs commit` to push your changes to the server.
 14. `SSH pluto`and then `cd checkedout/lilachop`
-15. Run `cvs up``
-16. Run `doas gmake installwww``
+15. Run `cvs up`
+16. Run `doas gmake installwww`
 
 You can run the CVS commands whenever you want; but if you're going to leave and come back to your work later, it's best to have them checked in.  They need to be in that order, however---first add the directory, then the file, then commit.
 
