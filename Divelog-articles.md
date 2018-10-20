@@ -16,10 +16,12 @@ E.g.:
 </p>
 ```
 
+* CVS Commit
+
 # When pushing to server:
 
 * `ssh pluto`
-*`CVS UP` (`CVS -q UP`)
+* `CVS UP` (`CVS -q UP`)
 * `gmake clean`
 * `gmake`
 * `doas gmake installwww`
