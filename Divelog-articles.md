@@ -1,5 +1,6 @@
 # When writing text
 
+* `CVS up`
 * Make sure all sentences start on a new line
 * Add links to names `<huck />`
 * Look up fish or location names in library.tbl file. In command line: `grep moray library.tbl`
@@ -16,12 +17,12 @@ E.g.:
 </p>
 ```
 
-* CVS Commit
+* `CVS Commit`
 
 # When pushing to server:
 
 * `ssh pluto`
-* `CVS UP` (`CVS -q UP`)
+* `CVS up` (`CVS -q up`)
 * `gmake clean`
 * `gmake`
 * `doas gmake installwww`
