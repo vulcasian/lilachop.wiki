@@ -15,3 +15,11 @@ E.g.:
                 We explored the ship, saw some <mediterranean_moray_eel />.
 </p>
 ```
+
+# When pushing to server:
+
+* `ssh pluto`
+*`CVS UP` (`CVS -q UP`)
+* `gmake clean`
+* `gmake`
+* `doas gmake installwww`
