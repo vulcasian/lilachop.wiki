@@ -6,11 +6,12 @@
 * No superfluous blank lines
 
 E.g.:
-
+```
  <p>
-                This was my `(<huck />'s)` first time seeing the `<um_el_faroud />` as a SCUBA
+                This was my (<huck />'s) first time seeing the <um_el_faroud /> as a SCUBA
                 diver (rather than as a freediver).
                 What a difference it was to be able to observe the wreck
                 without having to worry about running out of air!
-                We explored the ship, saw some `<mediterranean_moray_eel />`.
+                We explored the ship, saw some <mediterranean_moray_eel />.
 </p>
+```
