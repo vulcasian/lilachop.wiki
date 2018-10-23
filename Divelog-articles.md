@@ -2,7 +2,7 @@
 
 ## The depth chart
 ## Exporting from Subsurface
-1. Select dive zou want to export in Subsurface
+1. Select dive you want to export in Subsurface
 2. File -> Export -> Export format: Subsurface.xml & selection: selected dives
 3. Save to Source/divelog/data article##+1.huck.depth.ssrf
 
