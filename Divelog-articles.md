@@ -1,4 +1,21 @@
-# When writing text
+# Article
+
+## The depth chart
+## Exporting from Subsurface
+1. Select dive zou want to export in Subsurface
+2. File -> Export -> Export format: Subsurface.xml & selection: selected dives
+3. Save to Source/divelog/data article##+1.huck.depth.ssrf
+
+## Converting to xml
+* `ssrf2dcmd -i huck article###.depth.huck.ssrf > article###.depth.huck.xml`
+* View it: `dcmdterm -t article100.depth.huck.xml`
+
+## Commit selected files to CVS
+* `cvs add article###.huck.depth*`
+* `cvs commit`
+
+
+## Writing the text
 
 * `CVS up`
 * Make sure all sentences start on a new line
@@ -19,7 +36,7 @@ E.g.:
 
 * `CVS Commit`
 
-# When pushing to server:
+## When pushing article text to server:
 
 * `ssh pluto`
 * `CVS up` (`CVS -q up`)
